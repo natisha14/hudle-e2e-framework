@@ -1,0 +1,36 @@
+{
+  "users": {
+    "signup": {
+      "firstName": "Hudl",
+      "lastName": "User", 
+      "email": "hudl@gmail.com"
+    },
+    "invalidEmail": "invalid.emailss@nonexistents-domain.com",
+    "validEmail": "test@example.com",
+    "passwordReset": "reset.test@example.com"
+  },
+  "passwords": {
+    "invalid": "definitely-wrong-password-123"
+  },
+  "validation": {
+    "invalidEmailFormat": "1234556788@gmail.c"
+  },
+  "messages": {
+    "checkEmail": "Check Your Email",
+    "enterValidEmail": "Enter a valid email.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "createAccount": "Create Account"
+  }, 
+  "urls": {
+    "privacy": "https://www.hudl.com/privacy",
+    "terms": "https://www.hudl.com/terms"
+  },
+  "footer": {
+    "texts": [
+      "By continuing, you agree to our",
+      "Privacy Policy", 
+      "Terms of Service"
+    ]
+  }
+}

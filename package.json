@@ -1,0 +1,22 @@
+{
+  "name": "hudle-e2e-framework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "test": "cypress run --browser chrome --e2e",
+    "test:isolated": "zsh -c 'for s in cypress/e2e/**/*.cy.js; do echo Running $s; npx cypress run --browser chrome --e2e --spec \"$s\" || exit 1; done'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "engines": {
+    "node": ">=20 <21"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0",
+    "eslint": "^9.33.0",
+    "prettier": "^3.6.2"
+  }
+}
